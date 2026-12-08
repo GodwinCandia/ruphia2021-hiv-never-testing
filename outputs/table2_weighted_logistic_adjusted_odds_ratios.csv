@@ -1,0 +1,38 @@
+,aOR,lo95,hi95,p
+const,0.056,0.026,0.12,0.0
+age_group: 15-19,2.999,1.592,5.65,0.001
+age_group: 20-24,1.87,1.157,3.024,0.011
+age_group: 35-49,1.764,1.126,2.764,0.013
+age_group: 50+,5.223,3.227,8.454,0.0
+region: Southwestern,2.193,1.488,3.231,0.0
+country_origin: Burundi/Rwanda/other,0.45,0.312,0.65,0.0
+country_origin: DRC,1.127,0.748,1.699,0.566
+time_in_settlement: 0-2 years,0.76,0.501,1.153,0.197
+time_in_settlement: 6+ years,0.781,0.541,1.127,0.186
+education: None,1.303,0.926,1.833,0.129
+education: Secondary+,0.764,0.5,1.165,0.211
+wealth_quintile: Q1 lowest,0.962,0.639,1.449,0.853
+wealth_quintile: Q2,0.974,0.569,1.668,0.924
+wealth_quintile: Q4,0.898,0.592,1.36,0.61
+wealth_quintile: Q5 highest,0.606,0.411,0.896,0.012
+marital: Divorced/separated/widowed,1.674,1.199,2.339,0.003
+marital: Never married,3.11,2.083,4.645,0.0
+religion: Anglican/Protestant,1.148,0.875,1.506,0.318
+religion: Muslim/other,1.047,0.54,2.031,0.891
+religion: Pentecostal/other Christian,0.864,0.584,1.279,0.465
+worked_12m: Yes,0.629,0.446,0.887,0.008
+health_facility_visit_12m: No,3.606,2.65,4.906,0.0
+sexual_activity: Missing,3.412,1.251,9.305,0.016
+sexual_activity: Never had sex,3.39,1.909,6.02,0.0
+"sexual_activity: Sex, not in last 12m",1.36,0.954,1.938,0.09
+two_plus_lifetime_partners: Missing,0.582,0.258,1.312,0.192
+two_plus_lifetime_partners: Yes,0.681,0.531,0.874,0.003
+"sex_and_pregnancy: Female, ever pregnant",0.456,0.359,0.579,0.0
+"sex_and_pregnancy: Female, never pregnant",0.972,0.667,1.417,0.884
+"sex_and_pregnancy: Female, pregnancy missing",0.809,0.341,1.92,0.631
+alcohol_use: Any,0.936,0.638,1.373,0.736
+chronic_condition: Has a condition,1.14,0.829,1.567,0.421
+chronic_condition: Missing,0.887,0.446,1.764,0.733
+phq2_over3: Yes,1.559,0.914,2.659,0.103
+gad2_over3: Missing,0.639,0.18,2.271,0.489
+gad2_over3: Yes,1.035,0.64,1.673,0.89

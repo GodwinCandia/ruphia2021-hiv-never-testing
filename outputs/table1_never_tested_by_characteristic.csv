@@ -1,0 +1,54 @@
+variable,level,n,n_never_tested,weighted_%_never_tested
+age_group,15-19,669,409,61.4
+age_group,20-24,449,102,26.2
+age_group,25-34,710,62,9.7
+age_group,35-49,588,90,15.4
+age_group,50+,354,142,40.3
+region,Southwestern,1175,402,34.4
+region,West Nile,1595,403,28.6
+country_origin,Burundi/Rwanda/other,203,46,23.7
+country_origin,DRC,863,300,35.3
+country_origin,South Sudan,1704,459,29.5
+time_in_settlement,0-2 years,234,82,33.8
+time_in_settlement,3-5 years,1574,430,30.1
+time_in_settlement,6+ years,962,293,31.9
+education,None,692,187,28.3
+education,Primary,1518,490,34.7
+education,Secondary+,560,128,24.2
+wealth_quintile,Q1 lowest,555,157,31.6
+wealth_quintile,Q2,577,138,27.4
+wealth_quintile,Q3,565,182,34.1
+wealth_quintile,Q4,514,151,31.2
+wealth_quintile,Q5 highest,559,177,30.6
+marital,Divorced/separated/widowed,456,106,24.5
+marital,Married/cohabiting,1491,205,13.7
+marital,Never married,823,494,59.6
+religion,Anglican/Protestant,1172,342,30.8
+religion,Catholic,771,224,31.8
+religion,Muslim/other,106,26,26.2
+religion,Pentecostal/other Christian,721,213,31.0
+worked_12m,No,2153,688,34.4
+worked_12m,Yes,617,117,19.8
+health_facility_visit_12m,No,1330,568,44.4
+health_facility_visit_12m,Yes,1440,237,17.8
+sexual_activity,Missing,76,38,45.3
+sexual_activity,Never had sex,455,341,75.0
+sexual_activity,Sex in last 12m,1610,256,17.2
+sexual_activity,"Sex, not in last 12m",629,170,28.3
+two_plus_lifetime_partners,Missing,86,33,35.4
+two_plus_lifetime_partners,No,1804,623,37.9
+two_plus_lifetime_partners,Yes,880,149,17.7
+sex_and_pregnancy,"Female, ever pregnant",1322,190,15.1
+sex_and_pregnancy,"Female, never pregnant",377,227,61.1
+sex_and_pregnancy,"Female, pregnancy missing",36,25,68.6
+sex_and_pregnancy,Male,1035,363,35.5
+alcohol_use,Any,443,99,23.6
+alcohol_use,Never,2327,706,32.6
+chronic_condition,Has a condition,345,81,24.0
+chronic_condition,Missing,103,31,30.6
+chronic_condition,None reported,2322,693,31.9
+phq2_over3,No,2493,733,31.0
+phq2_over3,Yes,277,72,30.0
+gad2_over3,Missing,38,12,32.9
+gad2_over3,No,2416,717,31.5
+gad2_over3,Yes,316,76,25.9

@@ -1,0 +1,11 @@
+{
+  "n": 2770,
+  "n_never_tested": 805,
+  "weighted_prevalence_never_tested": 0.3095,
+  "clusters": 40,
+  "folds": 5,
+  "repeats": 20,
+  "n_dummy_predictors": 36,
+  "n_clusters_with_outcome": 40,
+  "LR_intercept": -2.8800616671563275
+}

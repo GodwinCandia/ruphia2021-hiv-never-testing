@@ -1,0 +1,15 @@
+model,metric,mean_over_repeats,p2.5,p97.5
+Weighted logistic regression,ROC_AUC,0.84,0.836,0.844
+Weighted logistic regression,PR_AUC,0.703,0.697,0.708
+Weighted logistic regression,Brier,0.145,0.143,0.148
+Weighted logistic regression,Cal_intercept,0.019,-0.042,0.089
+Weighted logistic regression,Cal_slope,0.884,0.863,0.911
+Weighted logistic regression,Sens_at_80pct_spec,0.723,0.708,0.739
+Weighted logistic regression,Sens_at_90pct_spec,0.553,0.531,0.58
+Gradient boosting,ROC_AUC,0.842,0.837,0.846
+Gradient boosting,PR_AUC,0.722,0.711,0.729
+Gradient boosting,Brier,0.142,0.14,0.145
+Gradient boosting,Cal_intercept,0.023,-0.021,0.08
+Gradient boosting,Cal_slope,0.934,0.899,0.959
+Gradient boosting,Sens_at_80pct_spec,0.734,0.72,0.743
+Gradient boosting,Sens_at_90pct_spec,0.56,0.541,0.583

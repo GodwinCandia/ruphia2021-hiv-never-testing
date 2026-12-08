@@ -1,0 +1,27 @@
+# RUPHIA / PHIA data must never be committed (data-use agreement)
+data/*
+!data/README.md
+*.dta
+*.sav
+*.sas7bdat
+*.xpt
+*.rds
+*.RData
+*.parquet
+*.feather
+*.xlsx
+*.xls
+*.zip
+# keep the aggregate result tables
+!outputs/*.csv
+
+# Generated figure copies
+outputs/manuscript_figures/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
